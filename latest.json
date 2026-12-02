@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.2",
-    "download_url":  "https://github.com/adrianmm123/SheManga/releases/download/v1.0.2/Instalar-SheManga.exe",
-    "sha256":  "3323dfd8c8b6b3a4eb57806de7490ec278179fd11655e9c4e2046f4af6b7d026",
-    "notes":  "Correção do modo de compatibilidade e melhorias de inicialização"
+    "version": "1.0.3",
+    "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.3/Instalar-SheManga.exe",
+    "sha256": "eae8f405c17550596d90d46470bc3e9851a970c0e36482284f2f91f799209d17",
+    "notes": "Corrige a atualização dos componentes do editor e a falha ao iniciar em instalações anteriores."
 }
