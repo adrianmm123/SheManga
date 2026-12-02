@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.4/Instalar-SheManga.exe",
-  "sha256": "e2baa333cc47db9aaf7a5649a630614bc6078a47db0cc86cb03f21bc807f0318",
-  "notes": "Corrige a falha de inicialização em PCs com processadores sem suporte a BMI2, como o Intel Core i5-3470. O editor passa a usar uma instrução compatível com esses processadores."
+  "version": "1.0.5",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.5/Instalar-SheManga.exe",
+  "sha256": "df3c52f92259a42a4c96fd54e7291b2ff244af289c8a36f72e9e052271a261d6",
+  "notes": "Corrige a inicialização em processadores sem suporte a BMI2, preservando os operandos e o estado do processador."
 }
