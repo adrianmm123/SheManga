@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.6/Instalar-SheManga.exe",
-  "sha256": "fdbb3a3c967877a08fd0e72eafeff044f98fe00432e7c8b1c6da4d3e808d63dc",
-  "notes": "Corrige a inicialização em processadores Intel Ivy Bridge, como o i5-3470, usando o editor 0.2.12 validado em compatibilidade. Instalador reduzido para 10,48 MB e atualização automática corrigida."
+  "version": "1.0.7",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.7/Instalar-SheManga.exe",
+  "sha256": "1c6949a6e719b916118ccd836495a366e7fa2db4973c5068f59985df72c77e9e",
+  "notes": "Corrige o acesso negado ao marcador de versão durante a instalação, salvando-o em LocalAppData e mantendo compatibilidade com instalações existentes."
 }
