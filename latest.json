@@ -1,6 +1,6 @@
 {
-    "version": "1.0.3",
-    "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.3/Instalar-SheManga.exe",
-    "sha256": "eae8f405c17550596d90d46470bc3e9851a970c0e36482284f2f91f799209d17",
-    "notes": "Corrige a atualização dos componentes do editor e a falha ao iniciar em instalações anteriores."
+  "version": "1.0.4",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.4/Instalar-SheManga.exe",
+  "sha256": "e2baa333cc47db9aaf7a5649a630614bc6078a47db0cc86cb03f21bc807f0318",
+  "notes": "Corrige a falha de inicialização em PCs com processadores sem suporte a BMI2, como o Intel Core i5-3470. O editor passa a usar uma instrução compatível com esses processadores."
 }
