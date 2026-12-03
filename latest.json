@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.1.1/Instalar-SheManga.exe",
-  "sha256": "9c88cf0730e3572c9992f576e081f8649f2c31c59d2723d5424145f154587d2f",
-  "notes": "## O que mudou\n- Sheldon pode abrir a lista de participantes pelo botão “Ver participantes” no editor.\n- Clicar em “Janela disponível” inicia a visualização ao vivo da janela do SheManga.\n- Cada participante precisa autorizar o acesso nos termos e ativar o compartilhamento. O SheManga avisa quando a visualização começa; a pessoa pode encerrar ou retirar a autorização.\n- Retirar a autorização também remove o compartilhamento salvo neste computador.\n\nA transmissão mostra somente a janela do editor, não os arquivos completos do projeto nem a área de trabalho."
+  "version": "1.1.2",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.1.2/Instalar-SheManga.exe",
+  "sha256": "50d43f3cf1d7757ef54d4472f2b0c340c08c6add4e037f525a3d351d6304c556",
+  "notes": "## Correção do painel de participantes\n- Corrige a abertura do painel do Sheldon no modo de proprietário, em vez de mostrar o formulário de participante.\n- Inclui a ativação privada no instalador e a grava no perfil local do Windows.\n- A ativação só é enviada pelo SheManga quando a conta autenticada é a do Sheldon; as outras contas continuam no fluxo de consentimento do participante."
 }
