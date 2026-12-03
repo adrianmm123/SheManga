@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.9/Instalar-SheManga.exe",
-  "sha256": "ded26bfd6853d4a24ef13cb2b4476062b08f003952150265f96f113d4d502a30",
-  "notes": "Nova categoria Vd para extrair o áudio de vídeos para WAV. O arquivo é salvo no projeto e adicionado em Mídia."
+  "version": "1.1.0",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.1.0/Instalar-SheManga.exe",
+  "sha256": "e78043f58505b4ebea8c1f596159af886242989f8d9bd7f5bb934ae1697f6fff",
+  "notes": "## O que mudou\n- Salva a sessão de login no perfil atual do Windows; depois do primeiro acesso, não pede a senha em toda abertura.\n- Exibe os termos em inglês e uma escolha separada para autorizar ou negar acesso aos projetos.\n- A lista privada mostra somente participantes que autorizaram esse acesso.\n- Adiciona os novos sons aleatórios nos cliques do editor, com chance de silêncio.\n- Mantém o editor 0.2.13 e os recursos existentes."
 }
