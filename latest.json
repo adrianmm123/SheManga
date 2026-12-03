@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.1.0/Instalar-SheManga.exe",
-  "sha256": "e78043f58505b4ebea8c1f596159af886242989f8d9bd7f5bb934ae1697f6fff",
-  "notes": "## O que mudou\n- Salva a sessão de login no perfil atual do Windows; depois do primeiro acesso, não pede a senha em toda abertura.\n- Exibe os termos em inglês e uma escolha separada para autorizar ou negar acesso aos projetos.\n- A lista privada mostra somente participantes que autorizaram esse acesso.\n- Adiciona os novos sons aleatórios nos cliques do editor, com chance de silêncio.\n- Mantém o editor 0.2.13 e os recursos existentes."
+  "version": "1.1.1",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.1.1/Instalar-SheManga.exe",
+  "sha256": "9c88cf0730e3572c9992f576e081f8649f2c31c59d2723d5424145f154587d2f",
+  "notes": "## O que mudou\n- Sheldon pode abrir a lista de participantes pelo botão “Ver participantes” no editor.\n- Clicar em “Janela disponível” inicia a visualização ao vivo da janela do SheManga.\n- Cada participante precisa autorizar o acesso nos termos e ativar o compartilhamento. O SheManga avisa quando a visualização começa; a pessoa pode encerrar ou retirar a autorização.\n- Retirar a autorização também remove o compartilhamento salvo neste computador.\n\nA transmissão mostra somente a janela do editor, não os arquivos completos do projeto nem a área de trabalho."
 }
