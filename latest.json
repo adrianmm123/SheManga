@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.8/Instalar-SheManga.exe",
-  "sha256": "461174163f5674192e445ba01f9faaa66ac45a5b44c9930c2a36f679f582c055",
-  "notes": "Remove o painel de novidades e os links da tela inicial. Atualiza o editor e verifica a integridade dos arquivos."
+  "version": "1.0.9",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.0.9/Instalar-SheManga.exe",
+  "sha256": "ded26bfd6853d4a24ef13cb2b4476062b08f003952150265f96f113d4d502a30",
+  "notes": "Nova categoria Vd para extrair o áudio de vídeos para WAV. O arquivo é salvo no projeto e adicionado em Mídia."
 }
