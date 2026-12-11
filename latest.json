@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.1.4/Instalar-SheManga.exe",
-  "sha256": "918237c317e4ed1e49299a3bcc885edac306b59e3481678bdc48ee2e4b7ac081",
-  "notes": "Corrige a colocação de fotos na linha do tempo para que a nova imagem não cubra a anterior. Corrige também o instalador para baixar o editor 1.1.4 correto."
+  "version": "1.1.5",
+  "download_url": "https://github.com/adrianmm123/SheManga/releases/download/v1.1.5/Instalar-SheManga.exe",
+  "sha256": "8f64ae21fbc4fbc7f0422430818f656c7a34ec07d1e38af7bc14a29dee07739e",
+  "notes": "Corrige a renovação automática da sessão durante a consulta e o salvamento dos termos. Exibe mensagens mais claras para sessão expirada, permissões e conexão."
 }
